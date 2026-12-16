@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-9-0b0b0b" alt="9 skills">
   <img src="https://img.shields.io/badge/prompts-6-0b0b0b" alt="6 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.8-0b0b0b" alt="version 0.1.8">
+  <img src="https://img.shields.io/badge/version-0.1.9-0b0b0b" alt="version 0.1.9">
 </p>
 
 ---
@@ -121,7 +121,7 @@ Demo data again: Arjun's shop is invented.
 <details>
 <summary><b>Do I need an Otto account?</b></summary>
 
-Yes. The audit reads the Meta or Google ad account you connected. It does not tell you whether to invest more.
+Yes. The audit reads the Meta or Google ad account you connected. It does not tell you whether to invest more. Connecting Otto and reading your accounts is free on every plan.
 </details>
 
 <details>
@@ -142,6 +142,42 @@ The prompt asks which one before any numbers.
 It says the account is too small to call a winner, and it doesn't borrow a benchmark from another shop.
 </details>
 
+<details>
+<summary><b>What does the ads audit check?</b></summary>
+
+Tracking first, then spend with no results, ads people have seen too often, ad sets likely chasing the same people, and account structure. It ends with three changes ranked by what they might save. Savings are estimates, with the working shown.
+</details>
+
+<details>
+<summary><b>Does it work with Meta and Google Ads?</b></summary>
+
+Yes, either or both. If only one is connected, it audits that one and gives you the link for the other.
+</details>
+
+<details>
+<summary><b>Why does it check tracking first?</b></summary>
+
+Every other number depends on it. If results aren't being recorded, it says so before anything else, still shows the spend, and judges on clicks instead of results.
+</details>
+
+<details>
+<summary><b>What can Otto see in my ad account?</b></summary>
+
+Only the ad accounts you connected and selected: the last 30 days of spend, results, campaigns, ad sets, ads and, for Google Search, search terms. The audit changes nothing.
+</details>
+
+<details>
+<summary><b>Is the Ads audit pack free?</b></summary>
+
+Yes. The prompts and skills are free and MIT licensed, and connecting Otto and reading your accounts is free on every plan. Posting, scheduling, comment auto-replies, the Otto app, and changing an ad, a budget or an audience through Otto are Otto Pro.
+</details>
+
+<details>
+<summary><b>Does it work in ChatGPT, and do I need Claude Code?</b></summary>
+
+The prompts work in Claude or ChatGPT with Otto connected, with nothing to install. The skills are for Claude, and you don't need Claude Code: in claude.ai or the desktop app, download the skill zips from the latest release and upload each one in Settings, Capabilities, Skills. In Claude Code, the two install commands above add the whole pack.
+</details>
+
 ## License
 
-MIT. Made by [Otto Webmaster](https://ottowebmaster.com). More skills: [otto-content-skills](https://github.com/ottowebmaster/otto-content-skills).
+MIT. Made by [Otto Webmaster](https://ottowebmaster.com). More packs and skills: every public Otto repo is at [github.com/ottowebmaster](https://github.com/ottowebmaster).

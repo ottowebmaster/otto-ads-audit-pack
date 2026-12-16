@@ -1,0 +1,12 @@
+{
+  "name": "otto-ads-audit-pack",
+  "version": "0.1.7",
+  "description": "Find where your ad budget is leaking: tracking, wasted spend, tired ads and overlapping audiences, ending in the three changes worth the most money.",
+  "author": {
+    "name": "Otto Webmaster",
+    "url": "https://ottowebmaster.com"
+  },
+  "license": "MIT",
+  "homepage": "https://ottowebmaster.com",
+  "repository": "https://github.com/ottowebmaster/otto-ads-audit-pack"
+}

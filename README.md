@@ -2,7 +2,7 @@
   <img src="assets/banner.png" alt="Otto ads audit pack: find where the budget leaks, without changing the account" width="100%">
 </p>
 
-<h3 align="center">Three ad changes worth the most money, as drafts you approve.<br><sub>Works in Claude or ChatGPT once Otto is connected.</sub></h3>
+<h3 align="center">Three ad changes worth the most money, as drafts you approve.<br><sub>Free: the prompts and skills are MIT licensed, and connecting Otto costs nothing.<br>Built and tested on Claude. The prompts also work in ChatGPT with Otto connected.</sub></h3>
 
 <p align="center">
   <a href="https://ottowebmaster.com/mcp"><img src="https://img.shields.io/badge/Connect%20Otto%20to%20Claude-1E9CF3?style=for-the-badge" alt="Connect Otto to Claude"></a>
@@ -10,9 +10,9 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
-  <img src="https://img.shields.io/badge/skill-9-0b0b0b" alt="9 skill">
+  <img src="https://img.shields.io/badge/skills-9-0b0b0b" alt="9 skills">
   <img src="https://img.shields.io/badge/prompts-6-0b0b0b" alt="6 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.7-0b0b0b" alt="version 0.1.7">
+  <img src="https://img.shields.io/badge/version-0.1.8-0b0b0b" alt="version 0.1.8">
 </p>
 
 ---
@@ -23,21 +23,22 @@
 - **Why it's different:** Tracking is checked before any cost per result. If the purchases aren't being recorded, the audit says so and doesn't rank the rest.
 - **What you get:** The spend that bought nothing, the ads people have seen too often, and draft exclusions. The account itself is unchanged.
 - **Start:** Connect the ad account, then paste prompt 1 in [PROMPTS.md](PROMPTS.md).
+- **Cost:** free. The prompts and skills are MIT licensed, and connecting Otto to Claude or ChatGPT costs nothing. The few steps that need Otto Pro are named under [Good to know](#good-to-know).
 
 ## See it
 
 Ask where the budget is leaking.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/result-dark.png">
-  <img src="assets/result-light.png" alt="Demo ads audit for Arjun's tea shop: purchases not recorded, 840 dollars of search terms with no sales, and one ad seen too often">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/result-dark.webp">
+  <img src="assets/result-light.webp" alt="Demo ads audit for Arjun's tea shop: purchases not recorded, 840 dollars of search terms with no sales, and one ad seen too often">
 </picture>
 
 The three changes come back as paused drafts.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/next-dark.png">
-  <img src="assets/next-light.png" alt="Demo next steps for Arjun's ads: fix tracking first, draft negative keywords, and wait for a yes before anything changes">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/next-dark.webp">
+  <img src="assets/next-light.webp" alt="Demo next steps for Arjun's ads: fix tracking first, draft negative keywords, and wait for a yes before anything changes">
 </picture>
 
 The business in these pictures is invented. The numbers are demo data, not a customer.
@@ -96,6 +97,17 @@ The business in these pictures is invented. The numbers are demo data, not a cus
 | 4. Why did my cost per result change? | the causes of a cost change, ranked by dollars. |
 | 5. Ad sets competing with each other | which ad sets to merge or exclude. |
 | 6. New ads from my winners | five new versions of your best ad. Nothing is launched. |
+
+### More examples
+
+Prompt 2 lists the search terms that spent money and sold nothing. The total is labelled as an estimate, and nothing is added to the account (`otto-wasted-spend`).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/waste-dark.webp">
+  <img src="assets/waste-light.webp" alt="Demo wasted-spend table for Arjun's tea shop: 840 dollars over 30 days across three search terms, labelled as an estimate, nothing added">
+</picture>
+
+Demo data again: Arjun's shop is invented.
 
 ## Good to know
 
